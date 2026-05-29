@@ -1,0 +1,11 @@
+flask
+gunicorn
+tensorflow
+numpy
+pandas
+pillow
+scikit-learn
+joblib
+firebase-admin
+requests
+schedule
